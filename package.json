@@ -1,0 +1,18 @@
+{
+  "name": "poc-stryker-vitest-phase-time",
+  "version": "1.0.0",
+  "description": "Where a Stryker 10.1 run on a Vitest 5.1 suite spends its time, by phase and by mutant",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "measure": "node scripts/measure.mjs"
+  },
+  "devDependencies": {
+    "@stryker-mutator/core": "10.1.1",
+    "@stryker-mutator/vitest-runner": "10.1.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "vitest": "5.1.2"
+  }
+}

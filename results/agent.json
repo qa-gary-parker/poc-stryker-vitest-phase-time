@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-19",
+  "model": "claude-sonnet-5-5",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "cli": "2.1.353 (Claude Code)",
+  "maxTurns": 60,
+  "tools": "Read,Write,Edit,Glob,Grep,Bash(npm test:*),Bash(npx vitest:*)",
+  "prompt": "prompts/spec.md",
+  "seconds": 117,
+  "turns": 23,
+  "costUsd": 0.31725929999999997,
+  "permissionDenials": 1,
+  "testRuns": 2,
+  "files": [
+    "src/LruCache.ts",
+    "src/binarySearch.ts",
+    "src/chunk.ts",
+    "src/dedupeBy.ts",
+    "src/formatBytes.ts",
+    "src/gcd.ts",
+    "src/index.ts",
+    "src/mergeIntervals.ts",
+    "src/paginate.ts",
+    "src/parseDuration.ts",
+    "src/range.ts",
+    "src/retryDelays.ts",
+    "src/slugify.ts",
+    "src/wrapText.ts",
+    "tests/arrays.test.ts",
+    "tests/lruCache.test.ts",
+    "tests/numbers.test.ts",
+    "tests/text.test.ts"
+  ]
+}

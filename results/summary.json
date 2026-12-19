@@ -1,0 +1,2313 @@
+{
+  "runsPerArm": 5,
+  "subject": {
+    "sourceFiles": 14,
+    "sourceLines": 213,
+    "testFiles": 4,
+    "tests": 116,
+    "coverage": {
+      "lines": 100,
+      "statements": 100,
+      "branches": 100,
+      "functions": 100
+    }
+  },
+  "mutants": {
+    "total": 329,
+    "killed": 275,
+    "survived": 36,
+    "noCoverage": 0,
+    "timeout": 18,
+    "timeoutTimer": 6,
+    "timeoutHitLimit": 12,
+    "score": 89.06,
+    "byFile": {
+      "src/LruCache.ts": {
+        "Killed": 26,
+        "Survived": 2,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 0
+      },
+      "src/binarySearch.ts": {
+        "Killed": 12,
+        "Survived": 2,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 4
+      },
+      "src/chunk.ts": {
+        "Killed": 10,
+        "Survived": 2,
+        "TimeoutTimer": 4,
+        "TimeoutHitLimit": 1
+      },
+      "src/dedupeBy.ts": {
+        "Killed": 9,
+        "Survived": 0,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 0
+      },
+      "src/formatBytes.ts": {
+        "Killed": 49,
+        "Survived": 6,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 1
+      },
+      "src/gcd.ts": {
+        "Killed": 9,
+        "Survived": 1,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 2
+      },
+      "src/mergeIntervals.ts": {
+        "Killed": 17,
+        "Survived": 0,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 0
+      },
+      "src/paginate.ts": {
+        "Killed": 39,
+        "Survived": 4,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 0
+      },
+      "src/parseDuration.ts": {
+        "Killed": 22,
+        "Survived": 2,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 0
+      },
+      "src/range.ts": {
+        "Killed": 15,
+        "Survived": 9,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 1
+      },
+      "src/retryDelays.ts": {
+        "Killed": 15,
+        "Survived": 1,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 1
+      },
+      "src/slugify.ts": {
+        "Killed": 13,
+        "Survived": 3,
+        "TimeoutTimer": 0,
+        "TimeoutHitLimit": 0
+      },
+      "src/wrapText.ts": {
+        "Killed": 39,
+        "Survived": 4,
+        "TimeoutTimer": 2,
+        "TimeoutHitLimit": 2
+      }
+    },
+    "timeouts": [
+      {
+        "file": "src/binarySearch.ts",
+        "line": 4,
+        "column": 20,
+        "mutator": "BlockStatement",
+        "replacement": "{}",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (2601/2600)"
+      },
+      {
+        "file": "src/binarySearch.ts",
+        "line": 5,
+        "column": 24,
+        "mutator": "ArithmeticOperator",
+        "replacement": "hi + lo",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (2601/2600)"
+      },
+      {
+        "file": "src/binarySearch.ts",
+        "line": 8,
+        "column": 26,
+        "mutator": "ArithmeticOperator",
+        "replacement": "mid - 1",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (1001/1000)"
+      },
+      {
+        "file": "src/binarySearch.ts",
+        "line": 9,
+        "column": 15,
+        "mutator": "ArithmeticOperator",
+        "replacement": "mid + 1",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (701/700)"
+      },
+      {
+        "file": "src/chunk.ts",
+        "line": 2,
+        "column": 7,
+        "mutator": "LogicalOperator",
+        "replacement": "!Number.isInteger(size) && size < 1",
+        "kind": "TimeoutTimer",
+        "reason": null
+      },
+      {
+        "file": "src/chunk.ts",
+        "line": 2,
+        "column": 7,
+        "mutator": "ConditionalExpression",
+        "replacement": "false",
+        "kind": "TimeoutTimer",
+        "reason": null
+      },
+      {
+        "file": "src/chunk.ts",
+        "line": 2,
+        "column": 34,
+        "mutator": "ConditionalExpression",
+        "replacement": "false",
+        "kind": "TimeoutTimer",
+        "reason": null
+      },
+      {
+        "file": "src/chunk.ts",
+        "line": 2,
+        "column": 44,
+        "mutator": "BlockStatement",
+        "replacement": "{}",
+        "kind": "TimeoutTimer",
+        "reason": null
+      },
+      {
+        "file": "src/chunk.ts",
+        "line": 6,
+        "column": 37,
+        "mutator": "AssignmentOperator",
+        "replacement": "i -= size",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (801/800)"
+      },
+      {
+        "file": "src/formatBytes.ts",
+        "line": 12,
+        "column": 52,
+        "mutator": "BlockStatement",
+        "replacement": "{}",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (2201/2200)"
+      },
+      {
+        "file": "src/gcd.ts",
+        "line": 7,
+        "column": 28,
+        "mutator": "ArrayDeclaration",
+        "replacement": "[]",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (2401/2400)"
+      },
+      {
+        "file": "src/gcd.ts",
+        "line": 7,
+        "column": 32,
+        "mutator": "ArithmeticOperator",
+        "replacement": "a * b",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (2401/2400)"
+      },
+      {
+        "file": "src/range.ts",
+        "line": 9,
+        "column": 30,
+        "mutator": "UpdateOperator",
+        "replacement": "i--",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (2901/2900)"
+      },
+      {
+        "file": "src/retryDelays.ts",
+        "line": 6,
+        "column": 33,
+        "mutator": "UpdateOperator",
+        "replacement": "i--",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (201201/201200)"
+      },
+      {
+        "file": "src/wrapText.ts",
+        "line": 2,
+        "column": 7,
+        "mutator": "ConditionalExpression",
+        "replacement": "false",
+        "kind": "TimeoutTimer",
+        "reason": null
+      },
+      {
+        "file": "src/wrapText.ts",
+        "line": 2,
+        "column": 9,
+        "mutator": "ConditionalExpression",
+        "replacement": "true",
+        "kind": "TimeoutTimer",
+        "reason": null
+      },
+      {
+        "file": "src/wrapText.ts",
+        "line": 10,
+        "column": 35,
+        "mutator": "BlockStatement",
+        "replacement": "{}",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (601/600)"
+      },
+      {
+        "file": "src/wrapText.ts",
+        "line": 12,
+        "column": 16,
+        "mutator": "MethodExpression",
+        "replacement": "rest",
+        "kind": "TimeoutHitLimit",
+        "reason": "Hit limit reached (601/600)"
+      }
+    ],
+    "survivors": [
+      {
+        "file": "src/binarySearch.ts",
+        "line": 3,
+        "column": 12,
+        "mutator": "ArithmeticOperator",
+        "replacement": "sorted.length + 1"
+      },
+      {
+        "file": "src/binarySearch.ts",
+        "line": 8,
+        "column": 9,
+        "mutator": "EqualityOperator",
+        "replacement": "v <= target"
+      },
+      {
+        "file": "src/chunk.ts",
+        "line": 2,
+        "column": 34,
+        "mutator": "EqualityOperator",
+        "replacement": "size <= 1"
+      },
+      {
+        "file": "src/chunk.ts",
+        "line": 3,
+        "column": 26,
+        "mutator": "StringLiteral",
+        "replacement": "``"
+      },
+      {
+        "file": "src/formatBytes.ts",
+        "line": 5,
+        "column": 26,
+        "mutator": "StringLiteral",
+        "replacement": "``"
+      },
+      {
+        "file": "src/formatBytes.ts",
+        "line": 7,
+        "column": 38,
+        "mutator": "ConditionalExpression",
+        "replacement": "false"
+      },
+      {
+        "file": "src/formatBytes.ts",
+        "line": 7,
+        "column": 54,
+        "mutator": "ConditionalExpression",
+        "replacement": "false"
+      },
+      {
+        "file": "src/formatBytes.ts",
+        "line": 7,
+        "column": 54,
+        "mutator": "EqualityOperator",
+        "replacement": "decimals >= 100"
+      },
+      {
+        "file": "src/formatBytes.ts",
+        "line": 8,
+        "column": 26,
+        "mutator": "StringLiteral",
+        "replacement": "\"\""
+      },
+      {
+        "file": "src/formatBytes.ts",
+        "line": 12,
+        "column": 10,
+        "mutator": "EqualityOperator",
+        "replacement": "value > 1024"
+      },
+      {
+        "file": "src/gcd.ts",
+        "line": 3,
+        "column": 25,
+        "mutator": "StringLiteral",
+        "replacement": "\"\""
+      },
+      {
+        "file": "src/LruCache.ts",
+        "line": 7,
+        "column": 28,
+        "mutator": "StringLiteral",
+        "replacement": "``"
+      },
+      {
+        "file": "src/LruCache.ts",
+        "line": 25,
+        "column": 5,
+        "mutator": "CallExpression",
+        "replacement": ";"
+      },
+      {
+        "file": "src/paginate.ts",
+        "line": 12,
+        "column": 26,
+        "mutator": "StringLiteral",
+        "replacement": "``"
+      },
+      {
+        "file": "src/paginate.ts",
+        "line": 14,
+        "column": 38,
+        "mutator": "EqualityOperator",
+        "replacement": "pageSize <= 1"
+      },
+      {
+        "file": "src/paginate.ts",
+        "line": 15,
+        "column": 26,
+        "mutator": "StringLiteral",
+        "replacement": "``"
+      },
+      {
+        "file": "src/paginate.ts",
+        "line": 20,
+        "column": 14,
+        "mutator": "ConditionalExpression",
+        "replacement": "false"
+      },
+      {
+        "file": "src/parseDuration.ts",
+        "line": 4,
+        "column": 7,
+        "mutator": "ConditionalExpression",
+        "replacement": "false"
+      },
+      {
+        "file": "src/parseDuration.ts",
+        "line": 5,
+        "column": 27,
+        "mutator": "StringLiteral",
+        "replacement": "``"
+      },
+      {
+        "file": "src/range.ts",
+        "line": 2,
+        "column": 7,
+        "mutator": "ConditionalExpression",
+        "replacement": "false"
+      },
+      {
+        "file": "src/range.ts",
+        "line": 2,
+        "column": 40,
+        "mutator": "StringLiteral",
+        "replacement": "\"\""
+      },
+      {
+        "file": "src/range.ts",
+        "line": 3,
+        "column": 7,
+        "mutator": "ConditionalExpression",
+        "replacement": "false"
+      },
+      {
+        "file": "src/range.ts",
+        "line": 3,
+        "column": 7,
+        "mutator": "LogicalOperator",
+        "replacement": "(!Number.isFinite(start) || !Number.isFinite(end)) && !Number.isFinite(step)"
+      },
+      {
+        "file": "src/range.ts",
+        "line": 3,
+        "column": 7,
+        "mutator": "ConditionalExpression",
+        "replacement": "false"
+      },
+      {
+        "file": "src/range.ts",
+        "line": 3,
+        "column": 7,
+        "mutator": "LogicalOperator",
+        "replacement": "!Number.isFinite(start) && !Number.isFinite(end)"
+      },
+      {
+        "file": "src/range.ts",
+        "line": 3,
+        "column": 83,
+        "mutator": "BlockStatement",
+        "replacement": "{}"
+      },
+      {
+        "file": "src/range.ts",
+        "line": 4,
+        "column": 26,
+        "mutator": "StringLiteral",
+        "replacement": "\"\""
+      },
+      {
+        "file": "src/range.ts",
+        "line": 7,
+        "column": 25,
+        "mutator": "ArrayDeclaration",
+        "replacement": "new Array()"
+      },
+      {
+        "file": "src/retryDelays.ts",
+        "line": 3,
+        "column": 26,
+        "mutator": "StringLiteral",
+        "replacement": "``"
+      },
+      {
+        "file": "src/slugify.ts",
+        "line": 4,
+        "column": 14,
+        "mutator": "Regex",
+        "replacement": "/\\p{M}/gu"
+      },
+      {
+        "file": "src/slugify.ts",
+        "line": 7,
+        "column": 14,
+        "mutator": "Regex",
+        "replacement": "/^-|-+$/g"
+      },
+      {
+        "file": "src/slugify.ts",
+        "line": 7,
+        "column": 14,
+        "mutator": "Regex",
+        "replacement": "/^-+|-$/g"
+      },
+      {
+        "file": "src/wrapText.ts",
+        "line": 2,
+        "column": 43,
+        "mutator": "StringLiteral",
+        "replacement": "``"
+      },
+      {
+        "file": "src/wrapText.ts",
+        "line": 6,
+        "column": 33,
+        "mutator": "Regex",
+        "replacement": "/\\s/"
+      },
+      {
+        "file": "src/wrapText.ts",
+        "line": 8,
+        "column": 9,
+        "mutator": "EqualityOperator",
+        "replacement": "rest.length >= width"
+      },
+      {
+        "file": "src/wrapText.ts",
+        "line": 10,
+        "column": 14,
+        "mutator": "EqualityOperator",
+        "replacement": "rest.length >= width"
+      }
+    ]
+  },
+  "statusFlips": [],
+  "arms": {
+    "default": {
+      "flags": "",
+      "runs": [
+        {
+          "workers": 13,
+          "timeoutMS": 5000,
+          "loadAvg": 3.78,
+          "phases": {
+            "setup": 854,
+            "initialRun": 323,
+            "mutation": 11635,
+            "report": 7,
+            "exit": 63,
+            "total": 12882
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 18.3,
+            "overheadMs": 298.7
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 703
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 56
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31814
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 1408
+            }
+          },
+          "durationsTotal": 33981
+        },
+        {
+          "workers": 13,
+          "timeoutMS": 5000,
+          "loadAvg": 6.56,
+          "phases": {
+            "setup": 944,
+            "initialRun": 325,
+            "mutation": 13958,
+            "report": 7,
+            "exit": 66,
+            "total": 15299
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 18.1,
+            "overheadMs": 298.9
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 1309
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 103
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31814
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 2043
+            }
+          },
+          "durationsTotal": 35270
+        },
+        {
+          "workers": 13,
+          "timeoutMS": 5000,
+          "loadAvg": 6.2,
+          "phases": {
+            "setup": 935,
+            "initialRun": 322,
+            "mutation": 13507,
+            "report": 6,
+            "exit": 64,
+            "total": 14834
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 17.7,
+            "overheadMs": 297.3
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 1179
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 98
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31806
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 1859
+            }
+          },
+          "durationsTotal": 34943
+        },
+        {
+          "workers": 13,
+          "timeoutMS": 5000,
+          "loadAvg": 5.08,
+          "phases": {
+            "setup": 943,
+            "initialRun": 325,
+            "mutation": 13649,
+            "report": 6,
+            "exit": 64,
+            "total": 14988
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 17.1,
+            "overheadMs": 297.9
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 1213
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 109
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31816
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 1976
+            }
+          },
+          "durationsTotal": 35115
+        },
+        {
+          "workers": 13,
+          "timeoutMS": 5000,
+          "loadAvg": 5.15,
+          "phases": {
+            "setup": 964,
+            "initialRun": 320,
+            "mutation": 13635,
+            "report": 6,
+            "exit": 63,
+            "total": 14989
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 18,
+            "overheadMs": 296
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 1240
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 106
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31795
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 1936
+            }
+          },
+          "durationsTotal": 35077
+        }
+      ],
+      "workers": 13,
+      "timeoutMS": 5000,
+      "phases": {
+        "setup": {
+          "median": 943,
+          "min": 854,
+          "max": 964
+        },
+        "initialRun": {
+          "median": 323,
+          "min": 320,
+          "max": 325
+        },
+        "mutation": {
+          "median": 13635,
+          "min": 11635,
+          "max": 13958
+        },
+        "report": {
+          "median": 6,
+          "min": 6,
+          "max": 7
+        },
+        "exit": {
+          "median": 64,
+          "min": 63,
+          "max": 66
+        },
+        "total": {
+          "median": 14988,
+          "min": 12882,
+          "max": 15299
+        }
+      },
+      "durations": {
+        "Killed": {
+          "mutants": 275,
+          "ms": {
+            "median": 1213,
+            "min": 703,
+            "max": 1309
+          }
+        },
+        "Survived": {
+          "mutants": 36,
+          "ms": {
+            "median": 103,
+            "min": 56,
+            "max": 109
+          }
+        },
+        "NoCoverage": {
+          "mutants": 0,
+          "ms": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          }
+        },
+        "TimeoutTimer": {
+          "mutants": 6,
+          "ms": {
+            "median": 31814,
+            "min": 31795,
+            "max": 31816
+          }
+        },
+        "TimeoutHitLimit": {
+          "mutants": 12,
+          "ms": {
+            "median": 1936,
+            "min": 1408,
+            "max": 2043
+          }
+        }
+      },
+      "durationsTotal": {
+        "median": 35077,
+        "min": 33981,
+        "max": 35270
+      }
+    },
+    "timeout-1s": {
+      "flags": "--timeoutMS 1000",
+      "runs": [
+        {
+          "workers": 13,
+          "timeoutMS": 1000,
+          "loadAvg": 6.08,
+          "phases": {
+            "setup": 942,
+            "initialRun": 319,
+            "mutation": 7633,
+            "report": 6,
+            "exit": 64,
+            "total": 8964
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 17.4,
+            "overheadMs": 294.6
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 692
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 58
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7788
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 1404
+            }
+          },
+          "durationsTotal": 9943
+        },
+        {
+          "workers": 13,
+          "timeoutMS": 1000,
+          "loadAvg": 9.14,
+          "phases": {
+            "setup": 975,
+            "initialRun": 321,
+            "mutation": 9837,
+            "report": 6,
+            "exit": 67,
+            "total": 11206
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 18.4,
+            "overheadMs": 295.6
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 1463
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 118
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7796
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 2418
+            }
+          },
+          "durationsTotal": 11795
+        },
+        {
+          "workers": 13,
+          "timeoutMS": 1000,
+          "loadAvg": 9.18,
+          "phases": {
+            "setup": 987,
+            "initialRun": 324,
+            "mutation": 9482,
+            "report": 6,
+            "exit": 63,
+            "total": 10862
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 18,
+            "overheadMs": 300
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 1394
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 112
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7830
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 2215
+            }
+          },
+          "durationsTotal": 11551
+        },
+        {
+          "workers": 13,
+          "timeoutMS": 1000,
+          "loadAvg": 9.79,
+          "phases": {
+            "setup": 982,
+            "initialRun": 319,
+            "mutation": 9439,
+            "report": 6,
+            "exit": 64,
+            "total": 10810
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 18,
+            "overheadMs": 294
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 1367
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 110
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7786
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 2270
+            }
+          },
+          "durationsTotal": 11533
+        },
+        {
+          "workers": 13,
+          "timeoutMS": 1000,
+          "loadAvg": 7.54,
+          "phases": {
+            "setup": 981,
+            "initialRun": 319,
+            "mutation": 9404,
+            "report": 6,
+            "exit": 67,
+            "total": 10777
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 18,
+            "overheadMs": 294
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 1252
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 104
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7787
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 2194
+            }
+          },
+          "durationsTotal": 11337
+        }
+      ],
+      "workers": 13,
+      "timeoutMS": 1000,
+      "phases": {
+        "setup": {
+          "median": 981,
+          "min": 942,
+          "max": 987
+        },
+        "initialRun": {
+          "median": 319,
+          "min": 319,
+          "max": 324
+        },
+        "mutation": {
+          "median": 9439,
+          "min": 7633,
+          "max": 9837
+        },
+        "report": {
+          "median": 6,
+          "min": 6,
+          "max": 6
+        },
+        "exit": {
+          "median": 64,
+          "min": 63,
+          "max": 67
+        },
+        "total": {
+          "median": 10810,
+          "min": 8964,
+          "max": 11206
+        }
+      },
+      "durations": {
+        "Killed": {
+          "mutants": 275,
+          "ms": {
+            "median": 1367,
+            "min": 692,
+            "max": 1463
+          }
+        },
+        "Survived": {
+          "mutants": 36,
+          "ms": {
+            "median": 110,
+            "min": 58,
+            "max": 118
+          }
+        },
+        "NoCoverage": {
+          "mutants": 0,
+          "ms": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          }
+        },
+        "TimeoutTimer": {
+          "mutants": 6,
+          "ms": {
+            "median": 7788,
+            "min": 7786,
+            "max": 7830
+          }
+        },
+        "TimeoutHitLimit": {
+          "mutants": 12,
+          "ms": {
+            "median": 2215,
+            "min": 1404,
+            "max": 2418
+          }
+        }
+      },
+      "durationsTotal": {
+        "median": 11533,
+        "min": 9943,
+        "max": 11795
+      }
+    },
+    "one-worker": {
+      "flags": "--concurrency 1",
+      "runs": [
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 8.5,
+          "phases": {
+            "setup": 947,
+            "initialRun": 286,
+            "mutation": 63507,
+            "report": 6,
+            "exit": 27,
+            "total": 64772
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.5,
+            "overheadMs": 262.5
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 528
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 44
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31599
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 691
+            }
+          },
+          "durationsTotal": 32862,
+          "mutationOutsideMutants": 30645
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 11.05,
+          "phases": {
+            "setup": 996,
+            "initialRun": 294,
+            "mutation": 63282,
+            "report": 6,
+            "exit": 27,
+            "total": 64605
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.9,
+            "overheadMs": 270.1
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 523
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31646
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 689
+            }
+          },
+          "durationsTotal": 32900,
+          "mutationOutsideMutants": 30382
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 11.64,
+          "phases": {
+            "setup": 1023,
+            "initialRun": 294,
+            "mutation": 63374,
+            "report": 9,
+            "exit": 31,
+            "total": 64731
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 17.2,
+            "overheadMs": 269.8
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 518
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31646
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 691
+            }
+          },
+          "durationsTotal": 32898,
+          "mutationOutsideMutants": 30476
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 11.87,
+          "phases": {
+            "setup": 989,
+            "initialRun": 296,
+            "mutation": 63335,
+            "report": 6,
+            "exit": 27,
+            "total": 64653
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 17,
+            "overheadMs": 272
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 516
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31656
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 692
+            }
+          },
+          "durationsTotal": 32907,
+          "mutationOutsideMutants": 30428
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 10.22,
+          "phases": {
+            "setup": 995,
+            "initialRun": 293,
+            "mutation": 63302,
+            "report": 6,
+            "exit": 26,
+            "total": 64622
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.3,
+            "overheadMs": 270.7
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 517
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31650
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 686
+            }
+          },
+          "durationsTotal": 32896,
+          "mutationOutsideMutants": 30406
+        }
+      ],
+      "workers": 1,
+      "timeoutMS": 5000,
+      "phases": {
+        "setup": {
+          "median": 995,
+          "min": 947,
+          "max": 1023
+        },
+        "initialRun": {
+          "median": 294,
+          "min": 286,
+          "max": 296
+        },
+        "mutation": {
+          "median": 63335,
+          "min": 63282,
+          "max": 63507
+        },
+        "report": {
+          "median": 6,
+          "min": 6,
+          "max": 9
+        },
+        "exit": {
+          "median": 27,
+          "min": 26,
+          "max": 31
+        },
+        "total": {
+          "median": 64653,
+          "min": 64605,
+          "max": 64772
+        }
+      },
+      "durations": {
+        "Killed": {
+          "mutants": 275,
+          "ms": {
+            "median": 518,
+            "min": 516,
+            "max": 528
+          }
+        },
+        "Survived": {
+          "mutants": 36,
+          "ms": {
+            "median": 43,
+            "min": 43,
+            "max": 44
+          }
+        },
+        "NoCoverage": {
+          "mutants": 0,
+          "ms": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          }
+        },
+        "TimeoutTimer": {
+          "mutants": 6,
+          "ms": {
+            "median": 31646,
+            "min": 31599,
+            "max": 31656
+          }
+        },
+        "TimeoutHitLimit": {
+          "mutants": 12,
+          "ms": {
+            "median": 691,
+            "min": 686,
+            "max": 692
+          }
+        }
+      },
+      "durationsTotal": {
+        "median": 32898,
+        "min": 32862,
+        "max": 32907
+      },
+      "mutationOutsideMutants": {
+        "median": 30428,
+        "min": 30382,
+        "max": 30645
+      }
+    },
+    "one-worker-timeout-1s": {
+      "flags": "--concurrency 1 --timeoutMS 1000",
+      "runs": [
+        {
+          "workers": 1,
+          "timeoutMS": 1000,
+          "loadAvg": 7.39,
+          "phases": {
+            "setup": 948,
+            "initialRun": 288,
+            "mutation": 39420,
+            "report": 6,
+            "exit": 28,
+            "total": 40690
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.7,
+            "overheadMs": 265.3
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 525
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7615
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 692
+            }
+          },
+          "durationsTotal": 8876,
+          "mutationOutsideMutants": 30544
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 1000,
+          "loadAvg": 7.01,
+          "phases": {
+            "setup": 929,
+            "initialRun": 277,
+            "mutation": 39067,
+            "report": 6,
+            "exit": 26,
+            "total": 40304
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 15.2,
+            "overheadMs": 254.8
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 521
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7552
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 678
+            }
+          },
+          "durationsTotal": 8794,
+          "mutationOutsideMutants": 30273
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 1000,
+          "loadAvg": 7.19,
+          "phases": {
+            "setup": 948,
+            "initialRun": 285,
+            "mutation": 39172,
+            "report": 10,
+            "exit": 29,
+            "total": 40443
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.4,
+            "overheadMs": 261.6
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 514
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 42
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7596
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 689
+            }
+          },
+          "durationsTotal": 8842,
+          "mutationOutsideMutants": 30330
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 1000,
+          "loadAvg": 7.86,
+          "phases": {
+            "setup": 930,
+            "initialRun": 278,
+            "mutation": 39091,
+            "report": 6,
+            "exit": 29,
+            "total": 40334
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.1,
+            "overheadMs": 255.9
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 516
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7560
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 683
+            }
+          },
+          "durationsTotal": 8802,
+          "mutationOutsideMutants": 30289
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 1000,
+          "loadAvg": 7.13,
+          "phases": {
+            "setup": 919,
+            "initialRun": 272,
+            "mutation": 39058,
+            "report": 6,
+            "exit": 26,
+            "total": 40281
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16,
+            "overheadMs": 250
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 515
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 7525
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 688
+            }
+          },
+          "durationsTotal": 8770,
+          "mutationOutsideMutants": 30288
+        }
+      ],
+      "workers": 1,
+      "timeoutMS": 1000,
+      "phases": {
+        "setup": {
+          "median": 930,
+          "min": 919,
+          "max": 948
+        },
+        "initialRun": {
+          "median": 278,
+          "min": 272,
+          "max": 288
+        },
+        "mutation": {
+          "median": 39091,
+          "min": 39058,
+          "max": 39420
+        },
+        "report": {
+          "median": 6,
+          "min": 6,
+          "max": 10
+        },
+        "exit": {
+          "median": 28,
+          "min": 26,
+          "max": 29
+        },
+        "total": {
+          "median": 40334,
+          "min": 40281,
+          "max": 40690
+        }
+      },
+      "durations": {
+        "Killed": {
+          "mutants": 275,
+          "ms": {
+            "median": 516,
+            "min": 514,
+            "max": 525
+          }
+        },
+        "Survived": {
+          "mutants": 36,
+          "ms": {
+            "median": 43,
+            "min": 42,
+            "max": 43
+          }
+        },
+        "NoCoverage": {
+          "mutants": 0,
+          "ms": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          }
+        },
+        "TimeoutTimer": {
+          "mutants": 6,
+          "ms": {
+            "median": 7560,
+            "min": 7525,
+            "max": 7615
+          }
+        },
+        "TimeoutHitLimit": {
+          "mutants": 12,
+          "ms": {
+            "median": 688,
+            "min": 678,
+            "max": 692
+          }
+        }
+      },
+      "durationsTotal": {
+        "median": 8802,
+        "min": 8770,
+        "max": 8876
+      },
+      "mutationOutsideMutants": {
+        "median": 30289,
+        "min": 30273,
+        "max": 30544
+      }
+    },
+    "one-worker-events": {
+      "flags": "--concurrency 1 --reporters clear-text,json,html,event-recorder",
+      "runs": [
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 7.2,
+          "phases": {
+            "setup": 962,
+            "initialRun": 290,
+            "mutation": 63389,
+            "report": 7,
+            "exit": 29,
+            "total": 64677
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.7,
+            "overheadMs": 266.3
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 524
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 44
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31622
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 711
+            }
+          },
+          "durationsTotal": 32901,
+          "mutationOutsideMutants": 30488,
+          "perMutant": {
+            "Killed": {
+              "mutants": 275,
+              "betweenMs": 15734,
+              "durationMs": 524,
+              "outsideMs": 15210,
+              "outsideMedianMs": 55
+            },
+            "Survived": {
+              "mutants": 36,
+              "betweenMs": 2044,
+              "durationMs": 44,
+              "outsideMs": 2000,
+              "outsideMedianMs": 55
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "betweenMs": 0,
+              "durationMs": 0,
+              "outsideMs": 0,
+              "outsideMedianMs": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "betweenMs": 44893,
+              "durationMs": 31622,
+              "outsideMs": 13271,
+              "outsideMedianMs": 2212
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "betweenMs": 712,
+              "durationMs": 711,
+              "outsideMs": 1,
+              "outsideMedianMs": 0
+            }
+          }
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 5.68,
+          "phases": {
+            "setup": 930,
+            "initialRun": 278,
+            "mutation": 63062,
+            "report": 6,
+            "exit": 26,
+            "total": 64302
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.3,
+            "overheadMs": 255.7
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 513
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31559
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 689
+            }
+          },
+          "durationsTotal": 32804,
+          "mutationOutsideMutants": 30258,
+          "perMutant": {
+            "Killed": {
+              "mutants": 275,
+              "betweenMs": 15515,
+              "durationMs": 513,
+              "outsideMs": 15002,
+              "outsideMedianMs": 55
+            },
+            "Survived": {
+              "mutants": 36,
+              "betweenMs": 2032,
+              "durationMs": 43,
+              "outsideMs": 1989,
+              "outsideMedianMs": 54
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "betweenMs": 0,
+              "durationMs": 0,
+              "outsideMs": 0,
+              "outsideMedianMs": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "betweenMs": 44818,
+              "durationMs": 31559,
+              "outsideMs": 13259,
+              "outsideMedianMs": 2211
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "betweenMs": 690,
+              "durationMs": 689,
+              "outsideMs": 1,
+              "outsideMedianMs": 0
+            }
+          }
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 6.08,
+          "phases": {
+            "setup": 949,
+            "initialRun": 286,
+            "mutation": 63180,
+            "report": 15,
+            "exit": 29,
+            "total": 64460
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16.5,
+            "overheadMs": 262.5
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 514
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31606
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 688
+            }
+          },
+          "durationsTotal": 32851,
+          "mutationOutsideMutants": 30329,
+          "perMutant": {
+            "Killed": {
+              "mutants": 275,
+              "betweenMs": 15622,
+              "durationMs": 515,
+              "outsideMs": 15107,
+              "outsideMedianMs": 55
+            },
+            "Survived": {
+              "mutants": 36,
+              "betweenMs": 2029,
+              "durationMs": 43,
+              "outsideMs": 1985,
+              "outsideMedianMs": 54
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "betweenMs": 0,
+              "durationMs": 0,
+              "outsideMs": 0,
+              "outsideMedianMs": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "betweenMs": 44851,
+              "durationMs": 31606,
+              "outsideMs": 13245,
+              "outsideMedianMs": 2207
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "betweenMs": 688,
+              "durationMs": 688,
+              "outsideMs": 0,
+              "outsideMedianMs": 0
+            }
+          }
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 6.41,
+          "phases": {
+            "setup": 930,
+            "initialRun": 285,
+            "mutation": 63415,
+            "report": 6,
+            "exit": 31,
+            "total": 64666
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16,
+            "overheadMs": 262
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 526
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 44
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31598
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 691
+            }
+          },
+          "durationsTotal": 32858,
+          "mutationOutsideMutants": 30557,
+          "perMutant": {
+            "Killed": {
+              "mutants": 275,
+              "betweenMs": 15798,
+              "durationMs": 525,
+              "outsideMs": 15273,
+              "outsideMedianMs": 55
+            },
+            "Survived": {
+              "mutants": 36,
+              "betweenMs": 2062,
+              "durationMs": 44,
+              "outsideMs": 2018,
+              "outsideMedianMs": 55
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "betweenMs": 0,
+              "durationMs": 0,
+              "outsideMs": 0,
+              "outsideMedianMs": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "betweenMs": 44858,
+              "durationMs": 31598,
+              "outsideMs": 13260,
+              "outsideMedianMs": 2209
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "betweenMs": 695,
+              "durationMs": 691,
+              "outsideMs": 4,
+              "outsideMedianMs": 0
+            }
+          }
+        },
+        {
+          "workers": 1,
+          "timeoutMS": 5000,
+          "loadAvg": 6.4,
+          "phases": {
+            "setup": 941,
+            "initialRun": 277,
+            "mutation": 63101,
+            "report": 10,
+            "exit": 31,
+            "total": 64360
+          },
+          "dryRun": {
+            "tests": 116,
+            "netMs": 16,
+            "overheadMs": 254
+          },
+          "durations": {
+            "Killed": {
+              "mutants": 275,
+              "ms": 514
+            },
+            "Survived": {
+              "mutants": 36,
+              "ms": 43
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "ms": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "ms": 31548
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "ms": 689
+            }
+          },
+          "durationsTotal": 32793,
+          "mutationOutsideMutants": 30308,
+          "perMutant": {
+            "Killed": {
+              "mutants": 275,
+              "betweenMs": 15581,
+              "durationMs": 513,
+              "outsideMs": 15068,
+              "outsideMedianMs": 55
+            },
+            "Survived": {
+              "mutants": 36,
+              "betweenMs": 2043,
+              "durationMs": 43,
+              "outsideMs": 2001,
+              "outsideMedianMs": 55
+            },
+            "NoCoverage": {
+              "mutants": 0,
+              "betweenMs": 0,
+              "durationMs": 0,
+              "outsideMs": 0,
+              "outsideMedianMs": 0
+            },
+            "TimeoutTimer": {
+              "mutants": 6,
+              "betweenMs": 44784,
+              "durationMs": 31548,
+              "outsideMs": 13236,
+              "outsideMedianMs": 2205
+            },
+            "TimeoutHitLimit": {
+              "mutants": 12,
+              "betweenMs": 691,
+              "durationMs": 689,
+              "outsideMs": 2,
+              "outsideMedianMs": 0
+            }
+          }
+        }
+      ],
+      "workers": 1,
+      "timeoutMS": 5000,
+      "phases": {
+        "setup": {
+          "median": 941,
+          "min": 930,
+          "max": 962
+        },
+        "initialRun": {
+          "median": 285,
+          "min": 277,
+          "max": 290
+        },
+        "mutation": {
+          "median": 63180,
+          "min": 63062,
+          "max": 63415
+        },
+        "report": {
+          "median": 7,
+          "min": 6,
+          "max": 15
+        },
+        "exit": {
+          "median": 29,
+          "min": 26,
+          "max": 31
+        },
+        "total": {
+          "median": 64460,
+          "min": 64302,
+          "max": 64677
+        }
+      },
+      "durations": {
+        "Killed": {
+          "mutants": 275,
+          "ms": {
+            "median": 514,
+            "min": 513,
+            "max": 526
+          }
+        },
+        "Survived": {
+          "mutants": 36,
+          "ms": {
+            "median": 43,
+            "min": 43,
+            "max": 44
+          }
+        },
+        "NoCoverage": {
+          "mutants": 0,
+          "ms": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          }
+        },
+        "TimeoutTimer": {
+          "mutants": 6,
+          "ms": {
+            "median": 31598,
+            "min": 31548,
+            "max": 31622
+          }
+        },
+        "TimeoutHitLimit": {
+          "mutants": 12,
+          "ms": {
+            "median": 689,
+            "min": 688,
+            "max": 711
+          }
+        }
+      },
+      "durationsTotal": {
+        "median": 32851,
+        "min": 32793,
+        "max": 32901
+      },
+      "mutationOutsideMutants": {
+        "median": 30329,
+        "min": 30258,
+        "max": 30557
+      },
+      "perMutant": {
+        "Killed": {
+          "mutants": 275,
+          "betweenMs": {
+            "median": 15622,
+            "min": 15515,
+            "max": 15798
+          },
+          "durationMs": {
+            "median": 515,
+            "min": 513,
+            "max": 525
+          },
+          "outsideMs": {
+            "median": 15107,
+            "min": 15002,
+            "max": 15273
+          },
+          "outsideMedianMs": {
+            "median": 55,
+            "min": 55,
+            "max": 55
+          }
+        },
+        "Survived": {
+          "mutants": 36,
+          "betweenMs": {
+            "median": 2043,
+            "min": 2029,
+            "max": 2062
+          },
+          "durationMs": {
+            "median": 43,
+            "min": 43,
+            "max": 44
+          },
+          "outsideMs": {
+            "median": 2000,
+            "min": 1985,
+            "max": 2018
+          },
+          "outsideMedianMs": {
+            "median": 55,
+            "min": 54,
+            "max": 55
+          }
+        },
+        "NoCoverage": {
+          "mutants": 0,
+          "betweenMs": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "durationMs": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "outsideMs": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          },
+          "outsideMedianMs": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          }
+        },
+        "TimeoutTimer": {
+          "mutants": 6,
+          "betweenMs": {
+            "median": 44851,
+            "min": 44784,
+            "max": 44893
+          },
+          "durationMs": {
+            "median": 31598,
+            "min": 31548,
+            "max": 31622
+          },
+          "outsideMs": {
+            "median": 13259,
+            "min": 13236,
+            "max": 13271
+          },
+          "outsideMedianMs": {
+            "median": 2209,
+            "min": 2205,
+            "max": 2212
+          }
+        },
+        "TimeoutHitLimit": {
+          "mutants": 12,
+          "betweenMs": {
+            "median": 691,
+            "min": 688,
+            "max": 712
+          },
+          "durationMs": {
+            "median": 689,
+            "min": 688,
+            "max": 711
+          },
+          "outsideMs": {
+            "median": 1,
+            "min": 0,
+            "max": 4
+          },
+          "outsideMedianMs": {
+            "median": 0,
+            "min": 0,
+            "max": 0
+          }
+        }
+      }
+    }
+  }
+}

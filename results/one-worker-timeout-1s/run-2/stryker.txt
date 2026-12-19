@@ -1,0 +1,333 @@
+11:42:48 (32658) INFO ProjectReader Found 14 of 52 file(s) to be mutated.
+11:42:48 (32658) INFO Instrumenter Instrumented 14 source file(s) with 329 mutant(s)
+11:42:48 (32658) INFO ConcurrencyTokenProvider Creating 1 test runner process(es).
+11:42:49 (32658) INFO DryRunExecutor Starting initial test run (vitest test runner with "perTest" coverage analysis). This may take a while.
+11:42:49 (32658) INFO DryRunExecutor Initial test run succeeded. Ran 116 tests in 0 seconds (net 15.18462900000037 ms, overhead 254.81537099999963 ms).
+
+All tests
+  arrays.test.ts
+    ✓ chunk > splits into equal chunks [line 5] (killed 10)
+    ~ chunk > leaves a shorter last chunk [line 8] (covered 15)
+    ~ chunk > returns one chunk when size exceeds length [line 11] (covered 15)
+    ~ chunk > returns [] for an empty array [line 14] (covered 12)
+    ~ chunk > does not change the input [line 17] (covered 15)
+    ~ chunk > throws RangeError for size 0 [line 22] (covered 10)
+    ~ chunk > throws RangeError for size -1 [line 22] (covered 10)
+    ~ chunk > throws RangeError for size 1.5 [line 22] (covered 7)
+    ~ chunk > throws RangeError for size NaN [line 22] (covered 7)
+    ~ chunk > throws RangeError for size Infinity [line 22] (covered 7)
+    ✓ range > excludes the end [line 28] (killed 12)
+    ✓ range > supports a step [line 31] (killed 2)
+    ✓ range > counts down with a negative step [line 34] (killed 1)
+    ~ range > returns [] when start equals end [line 38] (covered 19)
+    ~ range > returns [] when the step points away from end [line 41] (covered 19)
+    ~ range > handles fractional steps without drift [line 45] (covered 22)
+    ~ range > handles negative starts [line 50] (covered 22)
+    ~ range > throws RangeError when step is 0 [line 53] (covered 5)
+    ~ range > throws RangeError for non-finite arguments rather than looping forever [line 56] (covered 13)
+    ✓ binarySearch > finds every element [line 63] (killed 11)
+    ✓ binarySearch > returns -1 when absent [line 66] (killed 1)
+    ~ binarySearch > handles empty and single-element arrays [line 71] (covered 17)
+    ~ binarySearch > handles negative numbers [line 76] (covered 11)
+    ~ binarySearch > returns a valid index among duplicates [line 79] (covered 11)
+    ✓ mergeIntervals > merges overlapping intervals [line 86] (killed 12)
+    ✓ mergeIntervals > merges touching intervals [line 89] (killed 1)
+    ✓ mergeIntervals > keeps separate intervals [line 92] (killed 1)
+    ✓ mergeIntervals > sorts unsorted input [line 95] (killed 3)
+    ~ mergeIntervals > handles an interval contained in another [line 98] (covered 17)
+    ~ mergeIntervals > handles empty input [line 101] (covered 5)
+    ~ mergeIntervals > does not change its input or alias its intervals [line 104] (covered 17)
+    ~ mergeIntervals > does not alias a single interval [line 112] (covered 12)
+    ✓ dedupeBy > keeps the first item per key in original order [line 119] (killed 9)
+    ~ dedupeBy > compares keys by identity for objects [line 133] (covered 9)
+    ~ dedupeBy > treats falsy and undefined keys as keys [line 137] (covered 9)
+    ~ dedupeBy > handles empty input and does not change it [line 140] (covered 9)
+  lruCache.test.ts
+    ✓ LruCache > stores and retrieves values [line 5] (killed 11)
+    ✓ LruCache > evicts the least recently used key when full [line 13] (killed 8)
+    ✓ LruCache > get marks a key as most recently used [line 24] (killed 1)
+    ~ LruCache > set on an existing key updates it, refreshes it and does not evict [line 34] (covered 25)
+    ~ LruCache > has does not change the order [line 46] (covered 18)
+    ~ LruCache > a missed get does not change anything [line 56] (covered 20)
+    ✓ LruCache > delete removes a key and reports whether it existed [line 63] (killed 1)
+    ~ LruCache > frees room after delete [line 72] (covered 17)
+    ✓ LruCache > works with capacity 1 [line 82] (killed 1)
+    ~ LruCache > can hold undefined and falsy values [line 90] (covered 24)
+    ~ LruCache > never exceeds capacity [line 102] (covered 19)
+    ✓ LruCache > throws RangeError for capacity 0 [line 109] (killed 4)
+    ~ LruCache > throws RangeError for capacity -1 [line 109] (covered 10)
+    ~ LruCache > throws RangeError for capacity 1.5 [line 109] (covered 7)
+    ~ LruCache > throws RangeError for capacity NaN [line 109] (covered 7)
+  numbers.test.ts
+    ✓ gcd > computes the gcd [line 5] (killed 6)
+    ~ gcd > is symmetric [line 10] (covered 10)
+    ~ gcd > handles zero [line 13] (covered 10)
+    ~ gcd > never returns a negative result [line 18] (covered 10)
+    ~ gcd > handles large values [line 25] (covered 10)
+    ✓ gcd > throws TypeError for non-integers [line 28] (killed 3)
+    ✓ retryDelays > doubles each time [line 37] (killed 10)
+    ~ retryDelays > never exceeds the cap [line 40] (covered 15)
+    ~ retryDelays > caps the first delay too [line 43] (covered 15)
+    ✓ retryDelays > returns [] for 0 attempts [line 46] (killed 1)
+    ~ retryDelays > stays capped for very many attempts [line 49] (covered 15)
+    ✓ retryDelays > throws RangeError for invalid attempts [line 55] (killed 4)
+    ✓ paginate > describes a middle page [line 62] (killed 25)
+    ✓ paginate > describes the first page [line 67] (killed 2)
+    ✓ paginate > describes a short last page [line 72] (killed 2)
+    ~ paginate > handles an exact multiple [line 77] (covered 39)
+    ~ paginate > clamps page above the range [line 81] (covered 39)
+    ~ paginate > clamps page below the range [line 84] (covered 39)
+    ~ paginate > treats NaN page as the first page [line 88] (covered 37)
+    ~ paginate > handles a single item [line 91] (covered 39)
+    ✓ paginate > returns from and to of 0 when total is 0 [line 96] (killed 2)
+    ✓ paginate > throws RangeError for invalid pageSize or total [line 101] (killed 8)
+  text.test.ts
+    ✓ wrapText > wraps at spaces [line 5] (killed 26)
+    ✓ wrapText > allows a line of exactly width characters [line 8] (killed 2)
+    ✓ wrapText > never exceeds width [line 12] (killed 7)
+    ✓ wrapText > splits a word longer than width [line 17] (killed 1)
+    ~ wrapText > starts a long word on a new line and continues after its remainder [line 20] (covered 46)
+    ✓ wrapText > handles width 1 [line 24] (killed 1)
+    ✓ wrapText > collapses repeated and surrounding whitespace [line 27] (killed 1)
+    ✓ wrapText > returns [] for empty or blank text [line 30] (killed 1)
+    ~ wrapText > throws RangeError for width 0 [line 34] (covered 9)
+    ~ wrapText > throws RangeError for width -3 [line 34] (covered 9)
+    ~ wrapText > throws RangeError for width NaN [line 34] (covered 9)
+    ✓ slugify > lower-cases and hyphenates words [line 40] (killed 10)
+    ✓ slugify > removes accents [line 43] (killed 1)
+    ✓ slugify > collapses runs of separators and punctuation into one hyphen [line 46] (killed 1)
+    ✓ slugify > has no hyphen at either end [line 49] (killed 1)
+    ~ slugify > keeps digits [line 52] (covered 16)
+    ~ slugify > returns "" when nothing is left [line 55] (covered 16)
+    ~ slugify > is idempotent [line 59] (covered 16)
+    ✓ formatBytes > formats bytes without decimals [line 66] (killed 19)
+    ✓ formatBytes > uses base 1024 [line 71] (killed 8)
+    ✓ formatBytes > stays in TB for larger values [line 78] (killed 7)
+    ✓ formatBytes > respects decimals [line 81] (killed 1)
+    ✓ formatBytes > moves up a unit when rounding reaches 1024 [line 86] (killed 5)
+    ✓ formatBytes > throws RangeError on negative or non-finite counts [line 89] (killed 4)
+    ✓ formatBytes > throws RangeError on invalid decimals [line 94] (killed 5)
+    ✓ parseDuration > parses each unit [line 101] (killed 14)
+    ✓ parseDuration > parses compound durations [line 108] (killed 2)
+    ~ parseDuration > distinguishes m from ms [line 113] (covered 21)
+    ✓ parseDuration > accepts 0 and surrounding whitespace [line 117] (killed 1)
+    ✓ parseDuration > throws SyntaxError for "" [line 121] (killed 3)
+    ~ parseDuration > throws SyntaxError for "   " [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for "abc" [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for "10" [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for "s" [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for "5x" [line 121] (covered 19)
+    ✓ parseDuration > throws SyntaxError for "1h 30" [line 121] (killed 1)
+    ✓ parseDuration > throws SyntaxError for "1.5h" [line 121] (killed 1)
+    ~ parseDuration > throws SyntaxError for "-5s" [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for "5 s" [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for "1h,30m" [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for "1h30m!" [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for "h1" [line 121] (covered 19)
+    ~ parseDuration > throws SyntaxError for non-string input [line 127] (covered 9)
+
+[Survived] ArithmeticOperator
+src/binarySearch.ts:3:12
+-     let hi = sorted.length - 1;
++     let hi = sorted.length + 1;
+
+[Survived] EqualityOperator
+src/binarySearch.ts:8:9
+-       if (v < target) lo = mid + 1;
++       if (v <= target) lo = mid + 1;
+
+[Survived] EqualityOperator
+src/chunk.ts:2:34
+-     if (!Number.isInteger(size) || size < 1) {
++     if (!Number.isInteger(size) || size <= 1) {
+
+[Survived] StringLiteral
+src/chunk.ts:3:26
+-       throw new RangeError(`size must be a positive integer, got ${size}`);
++       throw new RangeError(``);
+
+[Survived] StringLiteral
+src/formatBytes.ts:5:26
+-       throw new RangeError(`bytes must be a finite, non-negative number, got ${bytes}`);
++       throw new RangeError(``);
+
+[Survived] ConditionalExpression
+src/formatBytes.ts:7:38
+-     if (!Number.isInteger(decimals) || decimals < 0 || decimals > 100) {
++     if (!Number.isInteger(decimals) || false || decimals > 100) {
+
+[Survived] ConditionalExpression
+src/formatBytes.ts:7:54
+-     if (!Number.isInteger(decimals) || decimals < 0 || decimals > 100) {
++     if (!Number.isInteger(decimals) || decimals < 0 || false) {
+
+[Survived] EqualityOperator
+src/formatBytes.ts:7:54
+-     if (!Number.isInteger(decimals) || decimals < 0 || decimals > 100) {
++     if (!Number.isInteger(decimals) || decimals < 0 || decimals >= 100) {
+
+[Survived] StringLiteral
+src/formatBytes.ts:8:26
+-       throw new RangeError('decimals must be an integer between 0 and 100');
++       throw new RangeError("");
+
+[Survived] EqualityOperator
+src/formatBytes.ts:12:10
+-     while (value >= 1024 && unit < UNITS.length - 1) {
++     while (value > 1024 && unit < UNITS.length - 1) {
+
+[Survived] StringLiteral
+src/gcd.ts:3:25
+-       throw new TypeError('gcd arguments must be integers');
++       throw new TypeError("");
+
+[Survived] StringLiteral
+src/LruCache.ts:7:28
+-         throw new RangeError(`capacity must be a positive integer, got ${capacity}`);
++         throw new RangeError(``);
+
+[Survived] CallExpression
+src/LruCache.ts:25:5
+-       this.map.delete(key);
++       ;
+
+[Survived] StringLiteral
+src/paginate.ts:12:26
+-       throw new RangeError(`total must be a non-negative integer, got ${total}`);
++       throw new RangeError(``);
+
+[Survived] EqualityOperator
+src/paginate.ts:14:38
+-     if (!Number.isInteger(pageSize) || pageSize < 1) {
++     if (!Number.isInteger(pageSize) || pageSize <= 1) {
+
+[Survived] StringLiteral
+src/paginate.ts:15:26
+-       throw new RangeError(`pageSize must be a positive integer, got ${pageSize}`);
++       throw new RangeError(``);
+
+[Survived] ConditionalExpression
+src/paginate.ts:20:14
+-     const to = total === 0 ? 0 : Math.min(total, p * pageSize);
++     const to = false ? 0 : Math.min(total, p * pageSize);
+
+[Survived] ConditionalExpression
+src/parseDuration.ts:4:7
+-     if (typeof text !== 'string' || !/^\s*(?:\d+(?:ms|s|m|h|d)\s*)+$/.test(text)) {
++     if (false || !/^\s*(?:\d+(?:ms|s|m|h|d)\s*)+$/.test(text)) {
+
+[Survived] StringLiteral
+src/parseDuration.ts:5:27
+-       throw new SyntaxError(`Invalid duration: ${JSON.stringify(text)}`);
++       throw new SyntaxError(``);
+
+[Survived] ConditionalExpression
+src/range.ts:2:7
+-     if (step === 0) throw new RangeError('step must not be 0');
++     if (false) throw new RangeError('step must not be 0');
+
+[Survived] StringLiteral
+src/range.ts:2:40
+-     if (step === 0) throw new RangeError('step must not be 0');
++     if (step === 0) throw new RangeError("");
+
+[Survived] ConditionalExpression
+src/range.ts:3:7
+-     if (!Number.isFinite(start) || !Number.isFinite(end) || !Number.isFinite(step)) {
++     if (false) {
+
+[Survived] LogicalOperator
+src/range.ts:3:7
+-     if (!Number.isFinite(start) || !Number.isFinite(end) || !Number.isFinite(step)) {
++     if ((!Number.isFinite(start) || !Number.isFinite(end)) && !Number.isFinite(step)) {
+
+[Survived] ConditionalExpression
+src/range.ts:3:7
+-     if (!Number.isFinite(start) || !Number.isFinite(end) || !Number.isFinite(step)) {
++     if (false || !Number.isFinite(step)) {
+
+[Survived] LogicalOperator
+src/range.ts:3:7
+-     if (!Number.isFinite(start) || !Number.isFinite(end) || !Number.isFinite(step)) {
++     if (!Number.isFinite(start) && !Number.isFinite(end) || !Number.isFinite(step)) {
+
+[Survived] BlockStatement
+src/range.ts:3:83
+-     if (!Number.isFinite(start) || !Number.isFinite(end) || !Number.isFinite(step)) {
+-       throw new RangeError('start, end and step must be finite numbers');
+-     }
++     if (!Number.isFinite(start) || !Number.isFinite(end) || !Number.isFinite(step)) {}
+
+[Survived] StringLiteral
+src/range.ts:4:26
+-       throw new RangeError('start, end and step must be finite numbers');
++       throw new RangeError("");
+
+[Survived] ArrayDeclaration
+src/range.ts:7:25
+-     const out: number[] = new Array(count);
++     const out: number[] = new Array();
+
+[Survived] StringLiteral
+src/retryDelays.ts:3:26
+-       throw new RangeError(`attempts must be a non-negative integer, got ${attempts}`);
++       throw new RangeError(``);
+
+[Survived] Regex
+src/slugify.ts:4:14
+-       .replace(/\p{M}+/gu, '')
++       .replace(/\p{M}/gu, '')
+
+[Survived] Regex
+src/slugify.ts:7:14
+-       .replace(/^-+|-+$/g, '');
++       .replace(/^-|-+$/g, '');
+
+[Survived] Regex
+src/slugify.ts:7:14
+-       .replace(/^-+|-+$/g, '');
++       .replace(/^-+|-$/g, '');
+
+[Survived] StringLiteral
+src/wrapText.ts:2:43
+-     if (!(width >= 1)) throw new RangeError(`width must be at least 1, got ${width}`);
++     if (!(width >= 1)) throw new RangeError(``);
+
+[Survived] Regex
+src/wrapText.ts:6:33
+-     for (const word of text.split(/\s+/).filter(Boolean)) {
++     for (const word of text.split(/\s/).filter(Boolean)) {
+
+[Survived] EqualityOperator
+src/wrapText.ts:8:9
+-       if (rest.length > width) {
++       if (rest.length >= width) {
+
+[Survived] EqualityOperator
+src/wrapText.ts:10:14
+-         while (rest.length > width) {
++         while (rest.length >= width) {
+
+Ran 2.80 tests per mutant on average.
+-------------------|------------------|----------|-----------|------------|----------|----------|
+                   | % Mutation score |          |           |            |          |          |
+File               |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
+-------------------|--------|---------|----------|-----------|------------|----------|----------|
+All files          |  89.06 |   89.06 |      275 |        18 |         36 |        0 |        0 |
+ binarySearch.ts   |  88.89 |   88.89 |       12 |         4 |          2 |        0 |        0 |
+ chunk.ts          |  88.24 |   88.24 |       10 |         5 |          2 |        0 |        0 |
+ dedupeBy.ts       | 100.00 |  100.00 |        9 |         0 |          0 |        0 |        0 |
+ formatBytes.ts    |  89.29 |   89.29 |       49 |         1 |          6 |        0 |        0 |
+ gcd.ts            |  91.67 |   91.67 |        9 |         2 |          1 |        0 |        0 |
+ LruCache.ts       |  92.86 |   92.86 |       26 |         0 |          2 |        0 |        0 |
+ mergeIntervals.ts | 100.00 |  100.00 |       17 |         0 |          0 |        0 |        0 |
+ paginate.ts       |  90.70 |   90.70 |       39 |         0 |          4 |        0 |        0 |
+ parseDuration.ts  |  91.67 |   91.67 |       22 |         0 |          2 |        0 |        0 |
+ range.ts          |  64.00 |   64.00 |       15 |         1 |          9 |        0 |        0 |
+ retryDelays.ts    |  94.12 |   94.12 |       15 |         1 |          1 |        0 |        0 |
+ slugify.ts        |  81.25 |   81.25 |       13 |         0 |          3 |        0 |        0 |
+ wrapText.ts       |  91.49 |   91.49 |       39 |         4 |          4 |        0 |        0 |
+-------------------|--------|---------|----------|-----------|------------|----------|----------|
+11:43:28 (32658) INFO HtmlReporter Your report can be found at: file://./reports/mutation/mutation.html
+11:43:28 (32658) INFO JsonReporter Your report can be found at: file://./reports/mutation/mutation.json
+11:43:28 (32658) INFO MutationTestExecutor Done in 39 seconds.
