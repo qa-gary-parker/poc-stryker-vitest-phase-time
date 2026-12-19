@@ -98,3 +98,12 @@ npx stryker run --concurrency 1 --timeoutMS 1000
 - The arms change 2 settings: `--concurrency` (default: 13 on this machine, or 1) and `--timeoutMS` (default: 5000, or 1000). The `one-worker-events` arm is `one-worker` with the `event-recorder` reporter added.
 - Each round runs every arm one time, in the order of the table.
 - Phases: setup is from process start to the log line `Starting initial test run`. The initial test run ends at `Initial test run succeeded`. The mutation phase ends at the first line of the clear-text report.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [Stryker on Vitest: 6 Mutants Took 71% of a One-Worker Mutation Phase](https://garyparker.dev/blog/stryker-vitest-mutation-run-time-by-phase)
+- Video: [youtu.be/fZv4_x_XJRk](https://youtu.be/fZv4_x_XJRk)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
